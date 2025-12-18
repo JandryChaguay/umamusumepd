@@ -1,0 +1,175 @@
+
+.img-inicio {
+  width: 20vw;
+  height: 59vh;
+  border-radius: 10px;
+}
+
+.img-inicio img {
+  width: 100%;
+  max-width: 350px;
+  display: block;
+  border-radius: 10px;
+}
+h5 {
+    display: flex;
+    align-items: center;      
+    justify-content: center; 
+    text-align: center
+}
+.contenedor4 {
+    display: flex;
+  align-items: center;
+  justify-content: center; 
+  gap: 20px;
+  max-width: 1100px;
+  margin: 20px auto;
+  width: 60vw;
+  height: 20vh;
+}
+.img-producto {
+  width: 40vw;
+  height: 40vh;
+  border-radius: 10px;
+}
+
+.img-producto img {
+  width: 110%;
+  max-width: 300px;
+  display: block;
+  border-radius: 10px;
+}
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    vertical-align:baseline;
+}
+
+
+body {
+    
+    font-family: sans-serif;
+    background: #ffffff;
+}
+
+.navbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffffff;
+}
+.menu {
+    display: flex;
+    background-color: #ffffff;
+    border-bottom: 2px solid #000;
+    padding: 10px 20px;
+  align-items: center;
+  justify-content: center; 
+}
+
+.logo {
+  height: 40px;  
+  display: flex;
+justify-content: center;
+align-items: center;        
+}
+
+.titulo {
+  font-size: 25px;
+  color: #000000;
+  margin: 0;
+  text-shadow:
+}
+
+.menu-btn {
+  margin-left: auto;
+  margin-right: 20px;
+  font-size: 26px;
+  color: white;
+  cursor: pointer;
+  user-select: none;
+
+}
+
+.menu {
+    display: flex;
+    background-color: #ffffff;
+    border-bottom: 2px solid #000;
+    padding: 10px 20px;
+  align-items: center;
+  justify-content: center; 
+}
+
+.menu a {
+    margin-right: 20px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    padding: 8px 12px;
+}
+
+.menu a:hover {
+    background-color: #000;
+    color: #fff;
+    border-radius: 5px;
+}
+
+
+.content-header{
+
+    height: 50vh;
+    width: 100%;
+    background: url(img/inicio.jpg) no-repeat center;
+    background-size: cover;
+    
+}
+
+.imagen{
+    width: 350px;
+    height: 400px;
+}
+
+.imagenn{
+    width: 50px;
+    height: 50px;
+}
+
+.descripcion-juego {
+    display: block;
+    margin: 0 auto;
+    height: 200vh;
+    width: 59vw;
+  background: white;
+  padding: 20px;
+  box-sizing: border-box;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.descripcion-juego h3 {
+    font-family: 'Lobster', cursive;
+  font-size: 25px;
+  margin-top: 0;
+  color: #000;
+}
+
+.descripcion-juego h4 {
+    font-family: 'Lobster', cursive;
+  font-size: 25px;
+  margin-bottom: 5px;
+  color: #000;
+}
+.descripcion-juego p {
+    font-size: 17px;
+  margin-bottom: 5px;
+  color: #000;
+}
+.contenedor {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  max-width: 1100px;
+  margin: 20px auto;
+}
